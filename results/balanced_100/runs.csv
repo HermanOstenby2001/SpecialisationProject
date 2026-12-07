@@ -1,0 +1,9 @@
+run,date,note,changes,sensitivity,specificity,unparsed,auroc
+v1,2026-10-13,First run on balanced_100. Only running with images,-,12/50,37/50,0,0.5192
+v2,2026-10-13,Include clinical information,use_clinical: False → True,14/50,34/50,0,0.5316
+v3,2026-10-13,Control run with black images,use_black_images: False → True,6/50,46/50,0,0.5112
+v4,2026-10-27,First run of cropping around the prostate,use_black_images: True → False; crop_prostate: None → True; crop_size_mm: None → 100,28/50,23/50,0,0.5044
+v5,2026-10-28,"Using only clinical text, no images at all",question changed; use_images: None → False; block_thinking: None → True,46/50,10/50,0,0.6456
+v6,2026-10-28,Using images in addition to clinical text for comparison to v5,use_images: False → True,41/50,6/50,0,0.5032
+v7,2026-10-28,"First full run of T2W, ADC, and HBV sequences combined","sequences: None → ['t2w', 'adc', 'hbv']; sequence_layout: None → blocked; introduction changed",29/50,24/50,0,0.5327999999999999
+v8,2026-10-28,"T2W, ADC, and HBV sequences combined without clinical variables",use_clinical: True → False,31/50,23/50,0,0.4772

@@ -1,0 +1,10 @@
+{
+  "run_name": "v1",
+  "date": "2026-10-02",
+  "model_id": "google/medgemma-1.5-4b-it",
+  "subset": "debug_10",
+  "question": null,
+  "use_black_images": false,
+  "max_new_tokens": null,
+  "note": "First JSON-only prompt. Its exact question text and max_new_tokens were not saved."
+}

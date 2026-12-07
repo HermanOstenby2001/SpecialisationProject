@@ -1,0 +1,9 @@
+{
+  "true_positives": 31,
+  "num_positives": 50,
+  "true_negatives": 23,
+  "num_negatives": 50,
+  "unparsed": 0,
+  "auroc": 0.4772,
+  "auroc_missing": 0
+}

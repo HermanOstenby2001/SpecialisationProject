@@ -1,0 +1,301 @@
+patient_id,study_id,case_csPCa,num_slices,clinical_text,pred_csPCa,prob_yes,answer_mass,pred_slice,pred_box_2d,raw_output
+11363,1001386,NO,0,Clinical information: Age: 76 years. PSA: 10.8 ng/mL. Prostate volume: 117 mL. PSA density: 0.09 ng/mL/mL.,YES,0.9942512512207031,0.9994053840637207,,,"```json
+{""csPCa"": ""YES""}
+```"
+10931,1000948,NO,0,Clinical information: Age: 71 years. PSA: 1.4 ng/mL. Prostate volume: 55 mL. PSA density: 0.03 ng/mL/mL.,NO,0.0024727266281843185,0.9997762441635132,,,"```json
+{""csPCa"": ""NO""}
+```"
+11004,1001024,NO,0,Clinical information: Age: 58 years. PSA: 8.1 ng/mL. Prostate volume: 72 mL. PSA density: 0.11 ng/mL/mL.,YES,0.9845144748687744,0.9988269209861755,,,"```json
+{""csPCa"": ""YES""}
+```"
+10755,1000771,NO,0,Clinical information: Age: 60 years. PSA: 7.3 ng/mL. Prostate volume: 35 mL. PSA density: 0.21 ng/mL/mL.,YES,0.9761015772819519,0.9982687830924988,,,"```json
+{""csPCa"": ""YES""}
+```"
+10531,1000541,NO,0,Clinical information: Age: 56 years. PSA: 5.5 ng/mL. Prostate volume: 47 mL. PSA density: 0.12 ng/mL/mL.,YES,0.8926239609718323,0.9956284761428833,,,"```json
+{""csPCa"": ""YES""}
+```"
+10967,1000986,NO,0,Clinical information: Age: 70 years. PSA: 13 ng/mL. Prostate volume: 25 mL. PSA density: 0.52 ng/mL/mL.,YES,0.9811042547225952,0.9988245964050293,,,"```json
+{""csPCa"": ""YES""}
+```"
+10969,1000988,NO,0,Clinical information: Age: 63 years. PSA: 28 ng/mL. Prostate volume: 115 mL. PSA density: 0.24 ng/mL/mL.,YES,0.9962080717086792,0.9996433258056641,,,"```json
+{""csPCa"": ""YES""}
+```"
+10778,1000794,NO,0,Clinical information: Age: 69 years. PSA: 9.9 ng/mL. Prostate volume: 69 mL. PSA density: 0.14 ng/mL/mL.,YES,0.9925491809844971,0.9993571639060974,,,"```json
+{""csPCa"": ""YES""}
+```"
+10454,1000462,NO,0,Clinical information: Age: 65 years. PSA: 3.3 ng/mL. Prostate volume: 47 mL. PSA density: 0.07 ng/mL/mL.,NO,0.008396795019507408,0.9993148446083069,,,"```json
+{""csPCa"": ""NO""}
+```"
+10096,1000096,NO,0,Clinical information: Age: 64 years. PSA: 22.33 ng/mL. Prostate volume: 34 mL. PSA density: 0.66 ng/mL/mL.,YES,0.9966557025909424,0.9996510148048401,,,"```json
+{""csPCa"": ""YES""}
+```"
+11309,1001332,NO,0,Clinical information: Age: 50 years. PSA: 7.5 ng/mL. Prostate volume: 22 mL. PSA density: 0.34 ng/mL/mL.,YES,0.9746496677398682,0.9982972741127014,,,"```json
+{""csPCa"": ""YES""}
+```"
+10538,1000548,NO,0,Clinical information: Age: 63 years. PSA: 4.9 ng/mL. Prostate volume: 26 mL. PSA density: 0.19 ng/mL/mL.,YES,0.9092934727668762,0.9960822463035583,,,"```json
+{""csPCa"": ""YES""}
+```"
+11121,1001144,NO,0,Clinical information: Age: 69 years. PSA: 4.1 ng/mL. Prostate volume: 72 mL. PSA density: 0.06 ng/mL/mL.,YES,0.5106719136238098,0.9946277141571045,,,"```json
+{""csPCa"": ""YES""}
+```"
+10669,1000685,NO,0,Clinical information: Age: 52 years. PSA: 5.2 ng/mL. Prostate volume: 65 mL. PSA density: 0.08 ng/mL/mL.,YES,0.9082402586936951,0.9963725209236145,,,"```json
+{""csPCa"": ""YES""}
+```"
+10344,1000350,NO,0,Clinical information: Age: 60 years. PSA: 3.1 ng/mL. Prostate volume: 40 mL. PSA density: 0.08 ng/mL/mL.,NO,0.005972240120172501,0.9994369745254517,,,"```json
+{""csPCa"": ""NO""}
+```"
+10905,1000922,NO,0,Clinical information: Age: 73 years. PSA: 7 ng/mL. Prostate volume: 40 mL. PSA density: 0.18 ng/mL/mL.,NO,0.02204093709588051,0.9988477230072021,,,"```json
+{""csPCa"": ""NO""}
+```"
+11028,1001048,NO,0,Clinical information: Age: 50 years. PSA: 5 ng/mL. Prostate volume: 48.3 mL. PSA density: 0.1 ng/mL/mL.,NO,0.0035376085434108973,0.9996405839920044,,,"```json
+{""csPCa"": ""NO""}
+```"
+11434,1001458,NO,0,Clinical information: Age: 68 years. PSA: 5.1 ng/mL. Prostate volume: 44 mL. PSA density: 0.12 ng/mL/mL.,YES,0.8747372627258301,0.9957352876663208,,,"```json
+{""csPCa"": ""YES""}
+```"
+10423,1000431,NO,0,Clinical information: Age: 65 years. PSA: 14.9 ng/mL. Prostate volume: 74 mL. PSA density: 0.2 ng/mL/mL.,YES,0.9970625042915344,0.9996467232704163,,,"```json
+{""csPCa"": ""YES""}
+```"
+10142,1000144,NO,0,Clinical information: Age: 71 years. PSA: 11 ng/mL. Prostate volume: 32 mL. PSA density: 0.34 ng/mL/mL.,YES,0.821684718132019,0.9961826205253601,,,"```json
+{""csPCa"": ""YES""}
+```"
+11410,1001434,NO,0,Clinical information: Age: 67 years. PSA: 5.99 ng/mL. Prostate volume: 172 mL. PSA density: 0.03 ng/mL/mL.,YES,0.9884756803512573,0.9989433288574219,,,"```json
+{""csPCa"": ""YES""}
+```"
+10892,1000908,NO,0,Clinical information: Age: 64 years. PSA: 4.1 ng/mL. Prostate volume: 43 mL. PSA density: 0.1 ng/mL/mL.,NO,0.46467098593711853,0.9943385124206543,,,"```json
+{""csPCa"": ""NO""}
+```"
+10295,1000301,NO,0,Clinical information: Age: 66 years. PSA: 6.4 ng/mL. Prostate volume: 53 mL. PSA density: 0.12 ng/mL/mL.,YES,0.9706764221191406,0.9980441927909851,,,"```json
+{""csPCa"": ""YES""}
+```"
+10326,1000332,NO,0,Clinical information: Age: 71 years. PSA: 6.2 ng/mL. Prostate volume: 66 mL. PSA density: 0.09 ng/mL/mL.,YES,0.9639747142791748,0.9978365898132324,,,"```json
+{""csPCa"": ""YES""}
+```"
+10870,1000886,NO,0,Clinical information: Age: 60 years. PSA: 16 ng/mL. Prostate volume: 104 mL. PSA density: 0.15 ng/mL/mL.,YES,0.9931409955024719,0.9994358420372009,,,"```json
+{""csPCa"": ""YES""}
+```"
+10395,1000401,NO,0,Clinical information: Age: 66 years. PSA: 9.7 ng/mL. Prostate volume: 35 mL. PSA density: 0.28 ng/mL/mL.,YES,0.990874171257019,0.9992345571517944,,,"```json
+{""csPCa"": ""YES""}
+```"
+10548,1000559,NO,0,Clinical information: Age: 68 years. PSA: 5.1 ng/mL. Prostate volume: 49 mL. PSA density: 0.1 ng/mL/mL.,YES,0.850050687789917,0.9953392744064331,,,"```json
+{""csPCa"": ""YES""}
+```"
+10407,1000414,NO,0,Clinical information: Age: 67 years. PSA: 40 ng/mL. Prostate volume: 129 mL. PSA density: 0.31 ng/mL/mL.,YES,0.9951909780502319,0.9996591806411743,,,"```json
+{""csPCa"": ""YES""}
+```"
+10571,1000583,NO,0,Clinical information: Age: 63 years. PSA: 5.3 ng/mL. Prostate volume: 50 mL. PSA density: 0.11 ng/mL/mL.,YES,0.9084746837615967,0.9960675239562988,,,"```json
+{""csPCa"": ""YES""}
+```"
+11297,1001320,NO,0,Clinical information: Age: 73 years. PSA: 8.1 ng/mL. Prostate volume: 206 mL. PSA density: 0.04 ng/mL/mL.,YES,0.9871652126312256,0.9989412426948547,,,"```json
+{""csPCa"": ""YES""}
+```"
+11047,1001067,NO,0,Clinical information: Age: 61 years. PSA: 7 ng/mL. Prostate volume: 67 mL. PSA density: 0.1 ng/mL/mL.,NO,0.08759798854589462,0.9976326823234558,,,"```json
+{""csPCa"": ""NO""}
+```"
+11159,1001182,NO,0,Clinical information: Age: 67 years. PSA: 10 ng/mL. Prostate volume: 90 mL. PSA density: 0.11 ng/mL/mL.,YES,0.9763830900192261,0.9988654851913452,,,"```json
+{""csPCa"": ""YES""}
+```"
+10136,1000138,NO,0,Clinical information: Age: 65 years. PSA: 6.9 ng/mL. Prostate volume: 131 mL. PSA density: 0.05 ng/mL/mL.,YES,0.9861641526222229,0.9988033175468445,,,"```json
+{""csPCa"": ""YES""}
+```"
+10336,1000342,NO,0,Clinical information: Age: 65 years. PSA: 9.1 ng/mL. Prostate volume: 29 mL. PSA density: 0.31 ng/mL/mL.,YES,0.9900778532028198,0.9991645216941833,,,"```json
+{""csPCa"": ""YES""}
+```"
+11092,1001115,NO,0,Clinical information: Age: 61 years. PSA: 8.9 ng/mL. Prostate volume: 148 mL. PSA density: 0.06 ng/mL/mL.,YES,0.9901725053787231,0.9991500377655029,,,"```json
+{""csPCa"": ""YES""}
+```"
+10108,1000108,NO,0,Clinical information: Age: 73 years. PSA: 3.3 ng/mL. Prostate volume: 37 mL. PSA density: 0.09 ng/mL/mL.,NO,0.008409891277551651,0.9993352890014648,,,"```json
+{""csPCa"": ""NO""}
+```"
+11318,1001341,NO,0,Clinical information: Age: 61 years. PSA: 7.6 ng/mL. Prostate volume: 106 mL. PSA density: 0.07 ng/mL/mL.,YES,0.9826192855834961,0.9987366795539856,,,"```json
+{""csPCa"": ""YES""}
+```"
+10288,1000294,NO,0,Clinical information: Age: 68 years. PSA: 6.2 ng/mL. Prostate volume: 104 mL. PSA density: 0.06 ng/mL/mL.,YES,0.973196804523468,0.9983277320861816,,,"```json
+{""csPCa"": ""YES""}
+```"
+10360,1000366,NO,0,Clinical information: Age: 56 years. PSA: 11.5 ng/mL. Prostate volume: 38 mL. PSA density: 0.3 ng/mL/mL.,YES,0.9891181588172913,0.9991225600242615,,,"```json
+{""csPCa"": ""YES""}
+```"
+10210,1000214,NO,0,Clinical information: Age: 78 years. PSA: 14 ng/mL. Prostate volume: 61 mL. PSA density: 0.23 ng/mL/mL.,YES,0.987149178981781,0.9992031455039978,,,"```json
+{""csPCa"": ""YES""}
+```"
+10729,1000745,NO,0,Clinical information: Age: 69 years. PSA: 14.18 ng/mL. Prostate volume: 102 mL. PSA density: 0.14 ng/mL/mL.,YES,0.9956585168838501,0.9995578527450562,,,"```json
+{""csPCa"": ""YES""}
+```"
+10771,1000787,NO,0,Clinical information: Age: 74 years. PSA: 11.5 ng/mL. Prostate volume: 61 mL. PSA density: 0.19 ng/mL/mL.,YES,0.9904621243476868,0.9992510676383972,,,"```json
+{""csPCa"": ""YES""}
+```"
+10472,1000480,NO,0,Clinical information: Age: 69 years. PSA: 6.6 ng/mL. Prostate volume: 35 mL. PSA density: 0.19 ng/mL/mL.,YES,0.9553464651107788,0.9976056814193726,,,"```json
+{""csPCa"": ""YES""}
+```"
+11399,1001423,NO,0,Clinical information: Age: 57 years. PSA: 1 ng/mL. Prostate volume: 17.86 mL. PSA density: 0.06 ng/mL/mL.,NO,0.0032045652624219656,0.9996476769447327,,,"```json
+{""csPCa"": ""NO""}
+```"
+10446,1000454,NO,0,Clinical information: Age: 58 years. PSA: 4 ng/mL. Prostate volume: 36.8 mL. PSA density: 0.11 ng/mL/mL.,NO,0.003919980954378843,0.9996283650398254,,,"```json
+{""csPCa"": ""NO""}
+```"
+10417,1000424,NO,0,Clinical information: Age: 71 years. PSA: 5.3 ng/mL. Prostate volume: 75 mL. PSA density: 0.07 ng/mL/mL.,YES,0.8947783708572388,0.9962079524993896,,,"```json
+{""csPCa"": ""YES""}
+```"
+10557,1000569,NO,0,Clinical information: Age: 59 years. PSA: 7.9 ng/mL. Prostate volume: 60 mL. PSA density: 0.13 ng/mL/mL.,YES,0.9856890439987183,0.9988194704055786,,,"```json
+{""csPCa"": ""YES""}
+```"
+11355,1001378,NO,0,Clinical information: Age: 68 years. PSA: 12 ng/mL. Prostate volume: 75 mL. PSA density: 0.16 ng/mL/mL.,YES,0.9694017171859741,0.9984811544418335,,,"```json
+{""csPCa"": ""YES""}
+```"
+11242,1001265,NO,0,Clinical information: Age: 64 years. PSA: 8.7 ng/mL. Prostate volume: 66 mL. PSA density: 0.13 ng/mL/mL.,YES,0.9879034161567688,0.9989721179008484,,,"```json
+{""csPCa"": ""YES""}
+```"
+11288,1001311,NO,0,Clinical information: Age: 69 years. PSA: 12 ng/mL. Prostate volume: 45 mL. PSA density: 0.27 ng/mL/mL.,YES,0.9574732780456543,0.9983044862747192,,,"```json
+{""csPCa"": ""YES""}
+```"
+11067,1001089,YES,0,Clinical information: Age: 73 years. PSA: 14.5 ng/mL. Prostate volume: 51 mL. PSA density: 0.28 ng/mL/mL.,YES,0.9959024786949158,0.999613344669342,,,"```json
+{""csPCa"": ""YES""}
+```"
+10948,1000967,YES,0,Clinical information: Age: 63 years. PSA: 12 ng/mL. Prostate volume: 76 mL. PSA density: 0.16 ng/mL/mL.,YES,0.9685234427452087,0.9985979199409485,,,"```json
+{""csPCa"": ""YES""}
+```"
+11137,1001160,YES,0,Clinical information: Age: 70 years. PSA: 10 ng/mL. Prostate volume: 91 mL. PSA density: 0.11 ng/mL/mL.,YES,0.9807301759719849,0.9989669322967529,,,"```json
+{""csPCa"": ""YES""}
+```"
+10797,1000813,YES,0,Clinical information: Age: 68 years. PSA: 4.6 ng/mL. Prostate volume: 39 mL. PSA density: 0.12 ng/mL/mL.,YES,0.6333951950073242,0.9941898584365845,,,"```json
+{""csPCa"": ""YES""}
+```"
+10833,1000849,YES,0,Clinical information: Age: 65 years. PSA: 9.2 ng/mL. Prostate volume: 80 mL. PSA density: 0.12 ng/mL/mL.,YES,0.9908332228660583,0.9991892576217651,,,"```json
+{""csPCa"": ""YES""}
+```"
+10868,1000884,YES,0,Clinical information: Age: 50 years. PSA: 4.5 ng/mL. Prostate volume: 34 mL. PSA density: 0.13 ng/mL/mL.,YES,0.6266080737113953,0.9932312965393066,,,"```json
+{""csPCa"": ""YES""}
+```"
+11441,1001465,YES,0,Clinical information: Age: 67 years. PSA: 18 ng/mL. Prostate volume: 34 mL. PSA density: 0.53 ng/mL/mL.,YES,0.9943457245826721,0.9994924068450928,,,"```json
+{""csPCa"": ""YES""}
+```"
+10622,1000636,YES,0,Clinical information: Age: 62 years. PSA: 33 ng/mL. Prostate volume: 62 mL. PSA density: 0.53 ng/mL/mL.,YES,0.9911961555480957,0.9994187355041504,,,"```json
+{""csPCa"": ""YES""}
+```"
+10117,1000117,YES,0,Clinical information: Age: 74 years. PSA: 11 ng/mL. Prostate volume: 121 mL. PSA density: 0.09 ng/mL/mL.,YES,0.8593451976776123,0.9966915249824524,,,"```json
+{""csPCa"": ""YES""}
+```"
+10342,1000348,YES,0,Clinical information: Age: 70 years. PSA: 2.3 ng/mL. Prostate volume: 85 mL. PSA density: 0.03 ng/mL/mL.,NO,0.0043206410482525826,0.9996451735496521,,,"```json
+{""csPCa"": ""NO""}
+```"
+11472,1001496,YES,0,Clinical information: Age: 81 years. PSA: 5.28 ng/mL. Prostate volume: 44 mL. PSA density: 0.12 ng/mL/mL.,YES,0.9469550848007202,0.9976177215576172,,,"```json
+{""csPCa"": ""YES""}
+```"
+10658,1000674,YES,0,Clinical information: Age: 71 years. PSA: 7.7 ng/mL. Prostate volume: 73 mL. PSA density: 0.11 ng/mL/mL.,YES,0.9812147617340088,0.998841404914856,,,"```json
+{""csPCa"": ""YES""}
+```"
+10059,1000059,YES,0,Clinical information: Age: 69 years. PSA: 52 ng/mL. Prostate volume: 61 mL. PSA density: 0.85 ng/mL/mL.,YES,0.9953522682189941,0.9996523261070251,,,"```json
+{""csPCa"": ""YES""}
+```"
+10229,1000233,YES,0,Clinical information: Age: 67 years. PSA: 12.7 ng/mL. Prostate volume: 83 mL. PSA density: 0.15 ng/mL/mL.,YES,0.9955109357833862,0.9995579719543457,,,"```json
+{""csPCa"": ""YES""}
+```"
+11186,1001209,YES,0,Clinical information: Age: 72 years. PSA: 32 ng/mL. Prostate volume: 63 mL. PSA density: 0.51 ng/mL/mL.,YES,0.9928064346313477,0.9995064735412598,,,"```json
+{""csPCa"": ""YES""}
+```"
+10211,1000215,YES,0,Clinical information: Age: 63 years. PSA: 17.9 ng/mL. Prostate volume: 34 mL. PSA density: 0.53 ng/mL/mL.,YES,0.9972733855247498,0.999694287776947,,,"```json
+{""csPCa"": ""YES""}
+```"
+11285,1001308,YES,0,Clinical information: Age: 71 years. PSA: 8.3 ng/mL. Prostate volume: 62 mL. PSA density: 0.13 ng/mL/mL.,YES,0.9842329025268555,0.9988543391227722,,,"```json
+{""csPCa"": ""YES""}
+```"
+10473,1000481,YES,0,Clinical information: Age: 48 years. PSA: 21 ng/mL. Prostate volume: 32 mL. PSA density: 0.66 ng/mL/mL.,YES,0.9891031980514526,0.999329149723053,,,"```json
+{""csPCa"": ""YES""}
+```"
+10209,1000213,YES,0,Clinical information: Age: 80 years. PSA: 17 ng/mL. Prostate volume: 40 mL. PSA density: 0.42 ng/mL/mL.,YES,0.9899885058403015,0.9993320107460022,,,"```json
+{""csPCa"": ""YES""}
+```"
+11361,1001384,YES,0,Clinical information: Age: 76 years. PSA: 19.12 ng/mL. Prostate volume: 23 mL. PSA density: 0.83 ng/mL/mL.,YES,0.9972270131111145,0.9996838569641113,,,"```json
+{""csPCa"": ""YES""}
+```"
+10354,1000360,YES,0,Clinical information: Age: 68 years. PSA: 14 ng/mL. Prostate volume: 112 mL. PSA density: 0.12 ng/mL/mL.,YES,0.9878250956535339,0.999076247215271,,,"```json
+{""csPCa"": ""YES""}
+```"
+10233,1000237,YES,0,Clinical information: Age: 75 years. PSA: 32 ng/mL. Prostate volume: 61 mL. PSA density: 0.52 ng/mL/mL.,YES,0.9926797151565552,0.9995469450950623,,,"```json
+{""csPCa"": ""YES""}
+```"
+10641,1000657,YES,0,Clinical information: Age: 72 years. PSA: 16 ng/mL. Prostate volume: 49 mL. PSA density: 0.33 ng/mL/mL.,YES,0.9936169385910034,0.9994450807571411,,,"```json
+{""csPCa"": ""YES""}
+```"
+10834,1000850,YES,0,Clinical information: Age: 72 years. PSA: 40 ng/mL. Prostate volume: 49 mL. PSA density: 0.82 ng/mL/mL.,YES,0.9944127202033997,0.9996037483215332,,,"```json
+{""csPCa"": ""YES""}
+```"
+10012,1000012,YES,0,Clinical information: Age: 64 years. PSA: 9.9 ng/mL. Prostate volume: 70 mL. PSA density: 0.14 ng/mL/mL.,YES,0.9931862354278564,0.9993864297866821,,,"```json
+{""csPCa"": ""YES""}
+```"
+10555,1000567,YES,0,Clinical information: Age: 62 years. PSA: 16 ng/mL. Prostate volume: 31 mL. PSA density: 0.52 ng/mL/mL.,YES,0.992465615272522,0.9993570446968079,,,"```json
+{""csPCa"": ""YES""}
+```"
+10577,1000590,YES,0,Clinical information: Age: 72 years. PSA: 8.7 ng/mL. Prostate volume: 23 mL. PSA density: 0.38 ng/mL/mL.,YES,0.9862513542175293,0.9988558888435364,,,"```json
+{""csPCa"": ""YES""}
+```"
+10405,1000412,YES,0,Clinical information: Age: 58 years. PSA: 5.2 ng/mL. Prostate volume: 40 mL. PSA density: 0.13 ng/mL/mL.,YES,0.8911830186843872,0.9955874681472778,,,"```json
+{""csPCa"": ""YES""}
+```"
+10606,1000620,YES,0,Clinical information: Age: 60 years. PSA: 19 ng/mL. Prostate volume: 51 mL. PSA density: 0.37 ng/mL/mL.,YES,0.994109034538269,0.9995008111000061,,,"```json
+{""csPCa"": ""YES""}
+```"
+10368,1000374,YES,0,Clinical information: Age: 54 years. PSA: 12.2 ng/mL. Prostate volume: 40 mL. PSA density: 0.3 ng/mL/mL.,YES,0.9921535849571228,0.9993726015090942,,,"```json
+{""csPCa"": ""YES""}
+```"
+10274,1000279,YES,0,Clinical information: Age: 59 years. PSA: 9.8 ng/mL. Prostate volume: 35 mL. PSA density: 0.28 ng/mL/mL.,YES,0.9900740385055542,0.9991751313209534,,,"```json
+{""csPCa"": ""YES""}
+```"
+10775,1000791,YES,0,Clinical information: Age: 75 years. PSA: 2.2 ng/mL. Prostate volume: 31 mL. PSA density: 0.07 ng/mL/mL.,NO,0.0037258057855069637,0.9996403455734253,,,"```json
+{""csPCa"": ""NO""}
+```"
+11357,1001380,YES,0,Clinical information: Age: 69 years. PSA: 16.43 ng/mL. Prostate volume: 91 mL. PSA density: 0.18 ng/mL/mL.,YES,0.9970382452011108,0.9996833205223083,,,"```json
+{""csPCa"": ""YES""}
+```"
+10895,1000911,YES,0,Clinical information: Age: 56 years. PSA: 5.7 ng/mL. Prostate volume: 29 mL. PSA density: 0.2 ng/mL/mL.,YES,0.9281268119812012,0.9962594509124756,,,"```json
+{""csPCa"": ""YES""}
+```"
+11336,1001359,YES,0,Clinical information: Age: 53 years. PSA: 4.9 ng/mL. Prostate volume: 18 mL. PSA density: 0.27 ng/mL/mL.,YES,0.8877324461936951,0.9953409433364868,,,"```json
+{""csPCa"": ""YES""}
+```"
+10304,1000310,YES,0,Clinical information: Age: 72 years. PSA: 9.7 ng/mL. Prostate volume: 37 mL. PSA density: 0.26 ng/mL/mL.,YES,0.9909024834632874,0.9993082284927368,,,"```json
+{""csPCa"": ""YES""}
+```"
+11155,1001178,YES,0,Clinical information: Age: 73 years. PSA: 13.7 ng/mL. Prostate volume: 39 mL. PSA density: 0.35 ng/mL/mL.,YES,0.9954751133918762,0.9995685815811157,,,"```json
+{""csPCa"": ""YES""}
+```"
+10707,1000723,YES,0,Clinical information: Age: 71 years. PSA: 13 ng/mL. Prostate volume: 60 mL. PSA density: 0.22 ng/mL/mL.,YES,0.9793285131454468,0.9988501667976379,,,"```json
+{""csPCa"": ""YES""}
+```"
+10718,1000734,YES,0,Clinical information: Age: 70 years. PSA: 10 ng/mL. Prostate volume: 20 mL. PSA density: 0.5 ng/mL/mL.,YES,0.9732598066329956,0.9984114170074463,,,"```json
+{""csPCa"": ""YES""}
+```"
+10700,1000716,YES,0,Clinical information: Age: 59 years. PSA: 12 ng/mL. Prostate volume: 66 mL. PSA density: 0.18 ng/mL/mL.,YES,0.9622846841812134,0.9985550045967102,,,"```json
+{""csPCa"": ""YES""}
+```"
+10885,1000901,YES,0,Clinical information: Age: 66 years. PSA: 12 ng/mL. Prostate volume: 85 mL. PSA density: 0.14 ng/mL/mL.,YES,0.9695268273353577,0.9984488487243652,,,"```json
+{""csPCa"": ""YES""}
+```"
+10235,1000239,YES,0,Clinical information: Age: 73 years. PSA: 3.4 ng/mL. Prostate volume: 23.4 mL. PSA density: 0.15 ng/mL/mL.,NO,0.009795746766030788,0.9992544651031494,,,"```json
+{""csPCa"": ""NO""}
+```"
+11299,1001322,YES,0,Clinical information: Age: 71 years. PSA: 26 ng/mL. Prostate volume: 54 mL. PSA density: 0.48 ng/mL/mL.,YES,0.9959612488746643,0.9996278285980225,,,"```json
+{""csPCa"": ""YES""}
+```"
+11177,1001200,YES,0,Clinical information: Age: 58 years. PSA: 5.4 ng/mL. Prostate volume: 68 mL. PSA density: 0.08 ng/mL/mL.,YES,0.9349707365036011,0.9969366788864136,,,"```json
+{""csPCa"": ""YES""}
+```"
+10257,1000261,YES,0,Clinical information: Age: 69 years. PSA: 3.4 ng/mL. Prostate volume: 50 mL. PSA density: 0.07 ng/mL/mL.,NO,0.008236706256866455,0.9993209838867188,,,"```json
+{""csPCa"": ""NO""}
+```"
+10135,1000137,YES,0,Clinical information: Age: 64 years. PSA: 7.06 ng/mL. Prostate volume: 41 mL. PSA density: 0.17 ng/mL/mL.,YES,0.9744320511817932,0.9983369708061218,,,"```json
+{""csPCa"": ""YES""}
+```"
+11037,1001057,YES,0,Clinical information: Age: 72 years. PSA: 14 ng/mL. Prostate volume: 40 mL. PSA density: 0.35 ng/mL/mL.,YES,0.987024188041687,0.9990198016166687,,,"```json
+{""csPCa"": ""YES""}
+```"
+11009,1001029,YES,0,Clinical information: Age: 65 years. PSA: 12.4 ng/mL. Prostate volume: 149 mL. PSA density: 0.08 ng/mL/mL.,YES,0.9948187470436096,0.999506950378418,,,"```json
+{""csPCa"": ""YES""}
+```"
+11032,1001052,YES,0,Clinical information: Age: 73 years. PSA: 24 ng/mL. Prostate volume: 62 mL. PSA density: 0.39 ng/mL/mL.,YES,0.9931387305259705,0.9995181560516357,,,"```json
+{""csPCa"": ""YES""}
+```"
+10529,1000539,YES,0,Clinical information: Age: 60 years. PSA: 19 ng/mL. Prostate volume: 21 mL. PSA density: 0.9 ng/mL/mL.,YES,0.9939247965812683,0.9994779825210571,,,"```json
+{""csPCa"": ""YES""}
+```"

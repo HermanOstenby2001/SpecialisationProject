@@ -1,0 +1,11 @@
+patient_id,study_id,case_csPCa,num_slices,pred_csPCa,pred_slice,pred_box_2d,raw_output
+10735,1000751,NO,27,NO,,,"{""csPCa"": ""NO"", ""slice"": null, ""box_2d"": null}"
+10489,1000497,NO,23,NO,,,"{""csPCa"": ""NO"", ""slice"": null, ""box_2d"": null}"
+10406,1000413,NO,19,NO,,,"{""csPCa"": ""NO"", ""slice"": null, ""box_2d"": null}"
+10664,1000680,NO,19,NO,,,"{""csPCa"": ""NO"", ""slice"": null, ""box_2d"": null}"
+10460,1000468,NO,25,NO,,,"{""csPCa"": ""NO"", ""slice"": null, ""box_2d"": null}"
+10957,1000976,YES,19,NO,,,"{""csPCa"": ""NO"", ""slice"": null, ""box_2d"": null}"
+10110,1000110,YES,27,NO,,,"{""csPCa"": ""NO"", ""slice"": null, ""box_2d"": null}"
+10220,1000224,YES,27,NO,,,"{""csPCa"": ""NO"", ""slice"": null, ""box_2d"": null}"
+10329,1000335,YES,27,NO,,,"{""csPCa"": ""NO"", ""slice"": null, ""box_2d"": null}"
+11471,1001495,YES,19,NO,,,"{""csPCa"": ""NO"", ""slice"": null, ""box_2d"": null}"

@@ -1,0 +1,12 @@
+{
+  "run_name": "v1",
+  "date": "2026-10-13",
+  "model_id": "google/medgemma-1.5-4b-it",
+  "log_run": true,
+  "subset": "balanced_100",
+  "question": "Does this scan show clinically significant prostate cancer (csPCa, ISUP grade 2 or higher)?\nAnswer only with a JSON object, with no other text, in this format:\n{\"csPCa\": \"YES\" or \"NO\", \"slice\": <number>, \"box_2d\": [y0, x0, y1, x1]}\n\"slice\" is the number of the slice where the most suspicious lesion is largest.\n\"box_2d\" is a bounding box around that lesion, with coordinates normalized to the range 0 to 1000 (y0, x0 = top-left corner, y1, x1 = bottom-right corner).\nIf the answer is \"NO\", answer exactly: {\"csPCa\": \"NO\", \"slice\": null, \"box_2d\": null}",
+  "use_black_images": false,
+  "use_clinical": false,
+  "max_new_tokens": 100,
+  "note": "First run on balanced_100. Only running with images"
+}
